@@ -144,19 +144,50 @@ def discover_end(html, year):
         candidates.append(parser.parse(f'{m[3] or m[1]} {m[4]}, {year}').date())
     return max(candidates).isoformat() if candidates else ''
 
+def final_decisions_passed(c, now):
+    """All known rounds must have a confirmed final decision; date-only uses Beijing dates."""
+    groups = {}
+    for event in c.get('events', []):
+        group = event['label'].rsplit(' · ', 1)[1] if ' · ' in event['label'] else ''
+        groups.setdefault(group, []).append(event)
+    if not groups or len(groups) < c.get('expected_rounds', 1):
+        return False
+    beijing_day = now.astimezone(dt.timezone(dt.timedelta(hours=8))).date()
+    for events in groups.values():
+        finals = [e for e in events if
+                  re.search(r'notification|final decisions?', e['label'], re.I) and
+                  not re.search(r'early|first.stage|phase.?1|round.?1|reviews?', e['label'], re.I)]
+        if not finals:
+            return False
+        for event in finals:
+            if event.get('tentative'):
+                return False
+            if event.get('instant'):
+                if now <= dt.datetime.fromisoformat(event['instant']): return False
+            elif event.get('date'):
+                if beijing_day <= dt.date.fromisoformat(event['date']): return False
+            else:
+                return False
+    return True
+
 def advance(c, now=NOW):
     c=dict(c); end=c.get('end_date')
-    # End of the conference day in AoE avoids advancing while an event is still running.
-    if end:
+    passed=final_decisions_passed(c, now)
+    # If final decisions are unavailable, retain the previous conference-end fallback.
+    if not passed and end:
         end_at=dt.datetime.combine(dt.date.fromisoformat(end)+dt.timedelta(days=1),dt.time(),dt.timezone(dt.timedelta(hours=-12)))
         passed=now>=end_at
-    else: passed=now.year>c['year']
+    elif not passed and not end:
+        passed=now.year>c['year']
     if passed:
-        c['year']+=c['step'];c['end_date']=''
+        c['year']+=c['step'];c['end_date']='';c['events']=[]
+        c['url']=url_for(c,c['year']);c['status']='next_edition'
+        for key in ['last_success','checked_at','error','location']:c.pop(key,None)
     return c
 
 def fetch(c):
     c=advance(c);year=c['year'];c['url']=url_for(c,year);c['checked_at']=NOW.isoformat()
+    if c.get('location',{}).get('year')!=year:c.pop('location',None)
     try:
         req=urllib.request.Request(c['url'],headers={'User-Agent':'AcademicCalendar/1.0 (public conference dates)'})
         with urllib.request.urlopen(req,timeout=25) as response:
@@ -198,9 +229,13 @@ if __name__=='__main__':
     configs=json.loads((ROOT/'conference-sources.json').read_text())
     previous=json.loads((ROOT/'conferences.json').read_text()) if (ROOT/'conferences.json').exists() else {'conferences':[]}
     prev={x['name']:x for x in previous['conferences']}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool: rows=list(pool.map(fetch,configs))
+    inputs=[dict(c,events=prev[c['name']].get('events',[])) if c['name'] in prev and prev[c['name']]['year']==c['year'] else c for c in configs]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool: rows=list(pool.map(fetch,inputs))
     rows=[merge_previous(c,prev.get(c['name'])) for c in rows]
+    rows=[fetch(advance(c)) if advance(c)['year']!=c['year'] else c for c in rows]
     write_data(rows)
-    for config,row in zip(configs,rows):config.update(year=row['year'],end_date=row.get('end_date',''))
+    for config,row in zip(configs,rows):
+        config.update(year=row['year'],end_date=row.get('end_date',''))
+        if config.get('location',{}).get('year')!=row['year']:config.pop('location',None)
     (ROOT/'conference-sources.json').write_text(json.dumps(configs,indent=2)+'\n')
     print('\n'.join(f"{c['name']} {c['year']}: {c['status']} ({len(c['events'])} milestones)" for c in rows))

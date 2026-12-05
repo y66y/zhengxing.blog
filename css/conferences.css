@@ -1,56 +1,50 @@
-/* Main-track conference calendar; scoped to preserve the rest of the homepage. */
-#conferences { overflow: hidden; }
+/* A compact row per conference or submission round. */
+#conferences { overflow:hidden; }
 .conference-heading { display:flex; justify-content:space-between; align-items:center; gap:1rem; background:linear-gradient(115deg,#eef5fc,#f9fbff); }
 .conference-heading h2 { margin:0; font-size:1.35rem; }
-.conference-kicker { display:block; margin-bottom:.3rem; color:#537392; font-size:.68rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; }
-.conference-timezone { padding:.35rem .65rem; background:white; border:1px solid #dce6f0; border-radius:2rem; color:#385b7a; font-size:.75rem; white-space:nowrap; }
-.conference-toolbar { display:flex; align-items:center; flex-wrap:wrap; gap:.8rem; padding:1rem 1.3rem; border-bottom:1px solid var(--border); }
-.conference-search { flex:1; min-width:160px; }
-.conference-search input { width:100%; padding:.6rem .8rem; border:1px solid #dce3eb; border-radius:.45rem; background:#fafbfd; color:var(--ink); font-size:.88rem; }
-.conference-toggle { display:flex; align-items:center; gap:.4rem; font-size:.8rem; color:#526475; cursor:pointer; }
-.conference-toggle input { accent-color:#2b679a; width:15px; height:15px; }
-.conference-count { color:#6c7b88; font-size:.75rem; white-space:nowrap; }
-.conference-table-scroll { max-height:760px; overflow:auto; scrollbar-color:#c5d3e0 #f5f8fb; }
-.conference-table { width:100%; border-collapse:separate; border-spacing:0; table-layout:fixed; font-size:.86rem; }
-.conference-table thead th { position:sticky; top:0; z-index:1; padding:.7rem 1.25rem; text-align:left; background:#f3f6f9; color:#536779; font-size:.69rem; letter-spacing:.07em; text-transform:uppercase; border-bottom:1px solid #e0e7ed; }
-.conference-table thead th:first-child { width:26%; }
-.conference-table tbody th,.conference-table tbody td { border-bottom:1px solid #e5ebf1; vertical-align:top; }
+.conference-kicker { display:block; margin-bottom:.25rem; color:#537392; font-size:.65rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; }
+.conference-timezone { padding:.3rem .6rem; background:white; border:1px solid #dce6f0; border-radius:2rem; color:#385b7a; font-size:.7rem; white-space:nowrap; }
+.conference-toolbar { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem; padding:.7rem 1rem; border-bottom:1px solid var(--border); }
+.conference-search { flex:1; min-width:150px; }
+.conference-search input { width:100%; padding:.45rem .65rem; border:1px solid #dce3eb; border-radius:.4rem; background:#fafbfd; color:var(--ink); font-size:.82rem; }
+.conference-toggle { display:flex; align-items:center; gap:.35rem; font-size:.75rem; color:#526475; cursor:pointer; }
+.conference-toggle input { accent-color:#2b679a; width:14px; height:14px; }
+.conference-count { color:#6c7b88; font-size:.7rem; white-space:nowrap; }
+.conference-table-scroll { max-height:680px; overflow:auto; scrollbar-color:#c5d3e0 #f5f8fb; }
+.conference-table { width:100%; min-width:860px; border-collapse:separate; border-spacing:0; table-layout:fixed; font-size:.76rem; }
+.conference-table thead th { position:sticky; top:0; z-index:1; padding:.55rem .7rem; text-align:left; background:#f3f6f9; color:#536779; font-size:.62rem; letter-spacing:.05em; text-transform:uppercase; border-bottom:1px solid #dce5ed; }
+.conference-table thead th:first-child { width:16%; }
+.conference-table thead th:nth-child(2) { width:20%; }
+.conference-table tbody th,.conference-table tbody td { border-bottom:1px solid #e5ebf1; vertical-align:top; padding:.7rem; }
 .conference-table tbody tr:last-child th,.conference-table tbody tr:last-child td { border-bottom:0; }
-.conference-name { padding:1.15rem 1.25rem; text-align:left; background:#fcfdff; }
-.conference-link { display:inline-block; color:#245779; font-size:1rem; line-height:1.4; font-weight:700; }
-.conference-arrow { margin-left:.35rem; color:#8fa9bc; font-size:.9rem; }
-.conference-source,.conference-end,.conference-cached { display:block; margin-top:.4rem; font-size:.66rem; line-height:1.5; font-weight:400; color:#7a8a98; }
-.conference-cached { color:#946221; }
-.conference-events { padding:.25rem 1.25rem; }
-.conference-event { display:grid; grid-template-columns:minmax(0,1fr) minmax(160px,.85fr); gap:1rem; align-items:center; padding:.75rem 0; border-bottom:1px dashed #e9edf2; }
-.conference-event:last-child { border-bottom:0; }
-.conference-label { color:#405264; line-height:1.5; font-size:.8rem; }
-.conference-date { display:flex; flex-direction:column; align-items:flex-start; gap:.2rem; color:#293d51; font-variant-numeric:tabular-nums; font-size:.82rem; }
+.conference-table tbody tr:hover { background:#f9fbfe; }
+.conference-name { text-align:left; background:#fcfdff; }
+.conference-link { display:inline-block; color:#245779; font-size:.85rem; line-height:1.4; font-weight:700; }
+.conference-arrow { margin-left:.2rem; color:#8fa9bc; font-size:.75rem; }
+.conference-round-title { display:block; width:fit-content; margin:.35rem 0 0; padding:.12rem .4rem; border-radius:.25rem; background:#eaf1f8; color:#446f91; font-size:.65rem; font-weight:700; }
+.conference-cached { display:block; margin-top:.3rem; font-size:.6rem; font-weight:400; color:#946221; }
+.conference-city { display:block; color:#4a6175; font-weight:700; line-height:1.4; font-size:.74rem; }
+.conference-venue { display:block; margin-top:.25rem; color:#7b8a97; font-size:.65rem; line-height:1.4; }
+.conference-milestones { display:flex; flex-wrap:wrap; gap:.55rem .8rem; }
+.conference-event { flex:1 0 102px; max-width:180px; min-width:0; }
+.conference-label { display:block; color:#63788b; font-size:.65rem; line-height:1.4; margin-bottom:.25rem; }
+.conference-date { display:flex; flex-direction:column; align-items:flex-start; gap:.18rem; color:#293d51; font-variant-numeric:tabular-nums; font-size:.7rem; }
 .conference-date time { white-space:nowrap; font-weight:700; }
-.conference-timer { color:#256a64; background:#eaf5f2; border-radius:.25rem; padding:.12rem .4rem; font-size:.7rem; font-weight:700; }
+.conference-timer { color:#256a64; background:#eaf5f2; border-radius:.2rem; padding:.08rem .3rem; font-size:.62rem; font-weight:700; white-space:nowrap; }
 .conference-timer.is-past { background:#f0f2f5; color:#8b96a1; font-weight:400; }
 .conference-timer.is-soon { background:#fff1df; color:#9b5e16; }
 .conference-tba { color:#8d98a4; font-style:italic; }
-.conference-date-note { display:block; color:#81909d; font-size:.65rem; line-height:1.5; }
-.conference-pending { margin:.65rem 0 .25rem; color:#6c8092; font-size:.8rem; }
-.conference-empty { padding:1rem 1.3rem; color:var(--muted); }
-.conference-footnote { padding:.85rem 1.3rem; background:#fafbfd; border-top:1px solid #e5ebf1; font-size:.7rem; color:#74818d; line-height:1.7; }
-.conference-footnote p { margin:.2rem 0; }
+.conference-date-note { display:block; color:#81909d; font-size:.6rem; line-height:1.4; }
+.conference-pending { margin:.15rem 0; color:#7b8b99; font-size:.72rem; }
+.conference-empty { padding:1rem; color:var(--muted); }
+.conference-footnote { padding:.65rem 1rem; background:#fafbfd; border-top:1px solid #e5ebf1; font-size:.65rem; color:#74818d; line-height:1.6; }
+.conference-footnote p { margin:.15rem 0; }
 .conference-updated { color:#53728a; }
 #conferences :focus-visible { outline:2px solid #3678ad; outline-offset:3px; }
 @media(max-width:650px) {
  .conference-heading { align-items:flex-start; }
  .conference-timezone { font-size:.6rem; }
- .conference-toolbar { padding:.8rem; gap:.65rem; }
- .conference-table thead th:first-child { width:32%; }
- .conference-table thead th { padding:.6rem .7rem; font-size:.6rem; }
- .conference-name { padding:.9rem .7rem; }
- .conference-link { font-size:.8rem; }
- .conference-source,.conference-end,.conference-cached { font-size:.6rem; }
- .conference-events { padding:.2rem .7rem; }
- .conference-event { grid-template-columns:1fr; gap:.3rem; padding:.7rem 0; }
- .conference-label { font-size:.74rem; }
- .conference-date { font-size:.75rem; }
- .conference-table-scroll { max-height:650px; }
- .conference-footnote { padding:.8rem; }
+ .conference-toolbar { padding:.65rem; gap:.6rem; }
+ .conference-table-scroll { max-height:580px; }
+ .conference-footnote { padding:.65rem; }
 }

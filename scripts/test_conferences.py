@@ -1,5 +1,6 @@
 import datetime as dt
 import unittest
+from test_rollover import NotificationRolloverTests
 from update_conferences import convert, extract, advance, merge_previous, discover_end
 
 class ConferenceTests(unittest.TestCase):
@@ -24,7 +25,7 @@ class ConferenceTests(unittest.TestCase):
         events=extract(html)
         self.assertEqual(len(events),2);self.assertIn('Winter',events[1]['label']);self.assertEqual(events[1]['precision'],'unknown')
     def test_rollover_end_of_aoe_day_and_biennial(self):
-        c=dict(year=2027,step=2,end_date='2027-10-07')
+        c=dict(year=2027,step=2,end_date='2027-10-07',url_template='https://example.org/{year}')
         self.assertEqual(advance(c,dt.datetime(2027,10,8,11,tzinfo=dt.timezone.utc))['year'],2027)
         result=advance(c,dt.datetime(2027,10,8,12,tzinfo=dt.timezone.utc))
         self.assertEqual(result['year'],2029);self.assertEqual(result['end_date'],'')
