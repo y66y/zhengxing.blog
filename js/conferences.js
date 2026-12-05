@@ -12,6 +12,7 @@
   let data = window.CONFERENCE_DATA || {conferences:[]};
   let dayKey = '';
   let editionKey = '';
+  let calendarRows = [];
   function beijing(instant) {
     const p = Object.fromEntries(fmt.formatToParts(new Date(instant)).map(x => [x.type,x.value]));
     return `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`;
@@ -75,8 +76,25 @@
     if(/paper.*(?:submission|deadline|due)|submission deadline/i.test(label)) return 'Full paper';
     return label;
   }
+  function fullPaperSortKey(events, now) {
+    const candidates=events.filter(e=>shortLabel(e.label.split(' · ')[0])==='Full paper')
+      .filter(e=>e.instant ? Number.isFinite(Date.parse(e.instant)) : /^\d{4}-\d{2}-\d{2}$/.test(e.date||''))
+      .map(e=>({bucket:pendingOrFuture(e,now)?0:1, date:e.instant?beijing(e.instant):e.date}));
+    candidates.sort(compareDeadlineKeys);
+    return candidates[0]||{bucket:2,date:''};
+  }
+  function compareDeadlineKeys(a,b) {
+    if(a.bucket!==b.bucket)return a.bucket-b.bucket;
+    const order=a.date.localeCompare(b.date);
+    return a.bucket===1?-order:order;
+  }
+  function sortRows(now) {
+    const sorted=calendarRows.map(row=>({...row,key:fullPaperSortKey(row.events,now)}))
+      .sort((a,b)=>compareDeadlineKeys(a.key,b.key)||a.position-b.position);
+    if(sorted.some((row,index)=>body.children[index]!==row.tr))body.append(...sorted.map(row=>row.tr));
+  }
   function render() {
-    const now=Date.now(); body.replaceChildren();
+    const now=Date.now(); body.replaceChildren(); calendarRows=[];
     const term=search.value.trim().toLowerCase();
     const conferences=data.conferences.filter(c=>c.name!=='IROS').map(c=>currentEdition(c,now));
     let visible=0;
@@ -134,6 +152,7 @@
         });
         if(events.length)td.append(milestones);
         tr.append(name,location,td);body.append(tr);
+        calendarRows.push({tr,events:allEvents,position:calendarRows.length});
       });
       if(shown)visible++;
     });
@@ -145,6 +164,7 @@
   }
   function tick() {
     const now=Date.now();
+    sortRows(now);
     root.querySelectorAll('[data-deadline]').forEach(timer=>{
       const seconds=Math.max(0,Math.floor((Date.parse(timer.dataset.deadline)-now)/1000));
       const done=Date.parse(timer.dataset.deadline)<=now;
