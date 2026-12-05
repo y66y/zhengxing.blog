@@ -28,10 +28,13 @@
 <script src="assets/world-map.js" defer></script>
 <script src="js/experience-data.js" defer></script>
 <script src="js/experience.js" defer></script>
+<link rel="stylesheet" href="css/conferences.css">
+<script src="js/conference-data.js" defer></script>
+<script src="js/conferences.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><nav class="nav-inner" aria-label="Main navigation"><a class="site-name" href="#top">Zheng Xing</a><div class="nav-links"><a href="#about">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#students">Students</a><a href="#services">Service</a><a href="#experience">Footprints</a></div></nav></header>
+<header class="site-header"><nav class="nav-inner" aria-label="Main navigation"><a class="site-name" href="#top">Zheng Xing</a><div class="nav-links"><a href="#about">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#students">Students</a><a href="#services">Service</a><a href="#experience">Footprints</a><a href="#conferences">Conferences</a></div></nav></header>
 <div class="page-layout">
 <aside class="profile-column" aria-label="Profile and contact information"><div class="profile-card">
   <img class="profile-photo" src="authors/head_portrait.jpg" width="210" height="210" alt="Portrait of Zheng Xing" fetchpriority="high">
@@ -140,6 +143,21 @@
 </dialog>
 
 <section id="contact" class="card contact-card" aria-labelledby="contact-title"><div class="card-body"><h2 class="section-title" id="contact-title">Contact</h2><p>College of Computer Science and Software Engineering<br>Shenzhen University &middot; Shenzhen, Guangdong, China</p><a href="mailto:zhengx@szu.edu.cn">zhengx@szu.edu.cn</a></div></section>
-<footer class="footer"><span>Last updated: November 2026 &middot; &copy; Zheng Xing</span><a href="https://github.com/luost26/academic-homepage">Inspired by academic-homepage</a></footer>
+<section id="conferences" class="card" aria-labelledby="conferences-title" data-feed="https://raw.githubusercontent.com/y66y/zhengxing.blog/master/conferences.json">
+  <div class="card-heading conference-heading"><div><span class="conference-kicker">Research calendar</span><h2 id="conferences-title">Conference Deadlines</h2></div><span class="conference-timezone">Beijing · UTC+8</span></div>
+  <div class="conference-toolbar">
+    <label class="conference-search"><input type="search" placeholder="Find a conference…" aria-label="Find a conference" autocomplete="off"></label>
+    <label class="conference-toggle"><input type="checkbox" id="conference-upcoming"> Upcoming only</label>
+    <span class="conference-count" role="status"></span>
+  </div>
+  <div class="conference-table-scroll" tabindex="0" role="region" aria-label="Conference deadlines, scroll to view all conferences">
+    <table class="conference-table"><thead><tr><th scope="col">Conference / Year</th><th scope="col">Key dates · Beijing time</th></tr></thead><tbody></tbody></table>
+    <p class="conference-empty" hidden>No matching conferences.</p>
+  </div>
+  <noscript><p class="conference-empty">Enable JavaScript to view the live calendar, or <a href="conferences.json">download the conference schedule</a>.</p></noscript>
+  <div class="conference-footnote"><p class="conference-updated"></p><p>Times are converted to Beijing time when the official cutoff and time zone are known. Date-only announcements retain the official date. Conference names link to official sources.</p><p>Countdowns update live. Schedules are checked every six hours once automatic updates are enabled; after a conference ends, the next edition is shown. Unannounced dates are never estimated.</p></div>
+</section>
+
+<footer class="footer"><span>Last updated: December 2026 &middot; &copy; Zheng Xing</span><a href="https://github.com/luost26/academic-homepage">Inspired by academic-homepage</a></footer>
 </main></div>
 </body></html>

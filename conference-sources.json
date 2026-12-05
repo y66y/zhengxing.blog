@@ -1,0 +1,128 @@
+[
+  {
+    "name": "MobiCom",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://www.sigmobile.org/mobicom/{year}/cfp.html",
+    "end_date": "2027-10-22"
+  },
+  {
+    "name": "INFOCOM",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://infocom{year}.ieee-infocom.org/call-papers",
+    "end_date": "2027-05-27"
+  },
+  {
+    "name": "AAAI",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://aaai.org/conference/aaai/aaai-{short}/areas-and-topics/",
+    "end_date": "2027-02-23"
+  },
+  {
+    "name": "WWW",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://www{year}.thewebconf.org/research-track-papers/",
+    "end_date": "2027-05-14"
+  },
+  {
+    "name": "ICCV",
+    "year": 2027,
+    "step": 2,
+    "url_template": "https://iccv.thecvf.com/Conferences/{year}/Dates",
+    "end_date": "2027-10-07"
+  },
+  {
+    "name": "CVPR",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://cvpr.thecvf.com/Conferences/{year}/Dates",
+    "end_date": "2027-06-24"
+  },
+  {
+    "name": "ACL",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://{year}.aclweb.org/",
+    "end_date": "2027-08-22"
+  },
+  {
+    "name": "KDD",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://kdd{year}.kdd.org/research-track-call-for-papers/",
+    "end_date": "2027-08-05"
+  },
+  {
+    "name": "ICML",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://icml.cc/Conferences/{year}/Dates",
+    "end_date": "2027-08-06"
+  },
+  {
+    "name": "NeurIPS",
+    "year": 2026,
+    "step": 1,
+    "url_template": "https://neurips.cc/Conferences/{year}/Dates",
+    "end_date": "2026-12-13"
+  },
+  {
+    "name": "ICLR",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://iclr.cc/Conferences/{year}/Dates",
+    "end_date": "2027-04-30"
+  },
+  {
+    "name": "SIGIR",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://sigir{year}.org/pages/submit-full.html",
+    "end_date": "2027-07-24"
+  },
+  {
+    "name": "ACM Multimedia",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://{year}.acmmm.org/",
+    "end_date": "2027-11-12"
+  },
+  {
+    "name": "IROS",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://{year}.ieee-iros.org/",
+    "end_date": "2027-10-01"
+  },
+  {
+    "name": "NDSS",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://www.ndss-symposium.org/ndss{year}/submissions/call-for-papers/",
+    "end_date": ""
+  },
+  {
+    "name": "GLOBECOM",
+    "year": 2026,
+    "step": 1,
+    "url_template": "https://globecom{year}.ieee-globecom.org/",
+    "end_date": "2026-12-11"
+  },
+  {
+    "name": "ICC",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://icc{year}.ieee-icc.org/authors/call-symposium-papers",
+    "end_date": "2027-06-03"
+  },
+  {
+    "name": "ICASSP",
+    "year": 2027,
+    "step": 1,
+    "url_template": "https://{year}.ieeeicassp.org/eventtype/important-dates/",
+    "end_date": "2027-05-21"
+  }
+]
