@@ -15,17 +15,10 @@
   },
   {
     "name": "INFOCOM",
-    "year": 2027,
+    "year": 2028,
     "step": 1,
     "url_template": "https://infocom{year}.ieee-infocom.org/call-papers",
-    "end_date": "2027-05-27",
-    "location": {
-      "year": 2027,
-      "city": "Honolulu, Hawaii, USA",
-      "venue": "Hilton Hawaiian Village",
-      "source": "https://r6.ieee.org/hawaii/event/ieee-infocom-2027-ieee-conference-on-computer-communications/",
-      "checked_at": "2026-12-05T11:49:12.795647+00:00"
-    }
+    "end_date": ""
   },
   {
     "name": "AAAI",
