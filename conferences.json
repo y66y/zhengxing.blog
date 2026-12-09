@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:23:43.528875+00:00",
+  "updated_at": "2026-12-09T11:20:34.334964+00:00",
   "timezone": "Asia/Shanghai",
   "conferences": [
     {
@@ -62,9 +62,9 @@
         }
       ],
       "url": "https://www.sigmobile.org/mobicom/2027/cfp.html",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "INFOCOM",
@@ -74,8 +74,8 @@
       "end_date": "",
       "events": [],
       "url": "https://infocom2028.ieee-infocom.org/call-papers",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "source_unavailable",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
@@ -86,7 +86,7 @@
       "end_date": "",
       "events": [],
       "url": "https://aaai.org/conference/aaai/aaai-28/areas-and-topics/",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "source_unavailable",
       "error": "Requested edition not confirmed"
     },
@@ -142,9 +142,9 @@
         }
       ],
       "url": "https://www2027.thewebconf.org/research-track-papers/",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "ICCV",
@@ -161,9 +161,9 @@
       },
       "events": [],
       "url": "https://iccv.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "dates_unconfirmed",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "CVPR",
@@ -205,9 +205,9 @@
         }
       ],
       "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "ACL",
@@ -243,9 +243,9 @@
         }
       ],
       "url": "https://2027.aclweb.org/",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "KDD",
@@ -282,9 +282,9 @@
         }
       ],
       "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "ICML",
@@ -332,9 +332,9 @@
         }
       ],
       "url": "https://icml.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "NeurIPS",
@@ -351,7 +351,7 @@
       },
       "events": [],
       "url": "https://neurips.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "source_unavailable",
       "error": "HTTP Error 404: Not Found"
     },
@@ -395,9 +395,9 @@
         }
       ],
       "url": "https://iclr.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "SIGIR",
@@ -433,9 +433,9 @@
         }
       ],
       "url": "https://sigir2027.org/pages/submit-full.html",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "ACM Multimedia",
@@ -452,9 +452,9 @@
       },
       "events": [],
       "url": "https://2027.acmmm.org/",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "dates_unconfirmed",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "NDSS",
@@ -514,9 +514,9 @@
         }
       ],
       "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "GLOBECOM",
@@ -540,9 +540,9 @@
         }
       ],
       "url": "https://globecom2026.ieee-globecom.org/",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "ICC",
@@ -578,9 +578,9 @@
         }
       ],
       "url": "https://icc2027.ieee-icc.org/authors/call-symposium-papers",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     },
     {
       "name": "ICASSP",
@@ -616,9 +616,9 @@
         }
       ],
       "url": "https://2027.ieeeicassp.org/eventtype/important-dates/",
-      "checked_at": "2026-12-08T18:23:43.528875+00:00",
+      "checked_at": "2026-12-09T11:20:34.334964+00:00",
       "status": "checked",
-      "last_success": "2026-12-08T18:23:43.528875+00:00"
+      "last_success": "2026-12-09T11:20:34.334964+00:00"
     }
   ]
 }
