@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#343a40">
+  <meta name="description" content="查阅中国主流学术人才计划、科研基金与地方代表政策，了解正式称号、主管单位、资助口径和申报要求，并追溯公开政策来源。">
+  <title>中国学术人才计划指南 | Zheng Xing</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./blog-theme.css">
+</head>
+<body>
+  <header class="blog-header"><nav class="blog-nav" aria-label="主导航"><a class="blog-brand" href="../index.html">Zheng Xing</a><div><a href="../index.html">Home</a><a href="#main" aria-current="page">Talent Guide</a><a href="#archiveTitle">Policy Archive</a></div></nav></header>
+  <div class="guide-layout">
+  <aside class="guide-sidebar" aria-label="学术资源导航"><div class="guide-profile">
+    <a href="../index.html" aria-label="Zheng Xing academic homepage"><img src="./assets/portrait.jpg" width="210" height="210" alt="Zheng Xing"></a>
+    <h2>Zheng Xing</h2><p>Assistant Professor<br>Shenzhen University</p>
+    <a class="guide-home-link" href="../index.html">Academic Homepage</a>
+  </div><div class="guide-menu"><h2>Academic Resources</h2><p>中国学术人才计划指南</p><a href="#main">人才计划层次与分支</a><a href="#archiveTitle">历史项目与旧名称</a><a href="#guideNotes">资料说明</a></div></aside>
+  <a class="skip-link" href="#main">跳至人才金字塔</a>
+  <div class="site-content">
+    <header class="topbar"><span class="breadcrumb">政策工具箱 <i>/</i> 人才计划</span><span class="update">资料核验 <time id="updateDate">2026-12-10</time></span></header>
+    <main id="main">
+      <section class="level-overview" aria-labelledby="levelTitle">
+        <div class="level-heading"><div><p class="eyebrow">NATIONAL · GUANGDONG · SHENZHEN</p><h1 id="levelTitle">中国学术人才计划指南</h1><p>金字塔表示参考层次，层内连接线表示总计划与分支关系；跨层分支可点击跳转。</p></div><span class="level-guide-label">先选层级，再看项目</span></div>
+        <div class="level-tabs" role="group" aria-label="行政层级筛选"><button data-level="国家级" aria-pressed="false">国家级 <span id="nationalLevelCount">—</span></button><button data-level="省级" aria-pressed="false">省级 · 广东 <span id="provincialLevelCount">—</span></button><button data-level="市级" aria-pressed="false">市级 · 深圳 <span id="municipalLevelCount">—</span></button><button data-level="all" class="active" aria-pressed="true">全部层级 <span id="allLevelCount">—</span></button></div>
+
+        <div class="pyramid-legend"><span class="legend-origin-employed">须海外任职：看申请时任职要求</span><span class="legend-origin-recruitment">海外引才：可能允许近期回国或已到岗</span><span>团队：科研群体支持</span><span>多档：内部子类不等高</span></div>
+        <div id="pyramidContent" aria-live="polite"></div>
+        <div class="pyramid-disclaimer" id="guideNotes"><strong>读图口径</strong><p>金字塔保持层次结构，层内树状连接表示计划隶属关系；跨层的同计划分支保留相互链接。地位 / 认可度为编辑归纳，非官方统一等级；同层项目非等值。行政层级表示政策组织范围，不等于学术价值高低。历史项目和旧名称不放入图中，集中在下方查阅；团队与专项荣誉保留类型标签，多档计划内部子类不等高。含年度通知待核项目，点击查看政策依据年份；图示不表示当前开放申请。</p></div>
+      </section>
+      <section class="stats" aria-label="收录概况"><div><strong id="totalStat">—</strong><span>收录条目</span></div><div><strong id="nationalStat">—</strong><span>国家与院所</span></div><div><strong id="regionalStat">—</strong><span>地方代表项目</span></div><div><strong id="historyStat">—</strong><span>历史与旧版条目</span></div><div><strong id="sourcesStat">—</strong><span>公开政策来源</span></div></section>
+    <footer class="guide-footer"><span>Academic Resources · Zheng Xing</span><a href="../index.html">返回学术主页</a></footer>
+    </main>
+  </div></div>
+  <div class="compare-bar" id="compareBar" hidden><div><strong>项目对比 <span id="compareCount">0 / 4</span></strong><div id="compareChips"></div></div><div class="compare-actions"><button id="clearCompare" class="quiet-button">清空</button><button id="openCompare" class="primary-button">并排对比</button></div></div>
+  <dialog id="detailDialog" aria-labelledby="dialogTitle"><div class="dialog-top"><span id="dialogContext">项目详情</span><div><button class="icon-button" id="printDetail" title="打印此项目" aria-label="打印此项目"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7zM17 11h1"/></svg></button><button class="icon-button close-dialog" aria-label="关闭详情"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div></div><div id="detailContent"></div></dialog>
+  <dialog id="compareDialog" class="comparison-dialog" aria-labelledby="compareTitle"><div class="dialog-top"><h2 id="compareTitle">并排看清差异</h2><div><button id="printCompare" class="quiet-button">打印对比</button><button class="icon-button close-dialog" aria-label="关闭对比"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div></div><p class="compare-intro">对比的是不同类型政策的公开条件，不代表官方等级或学术水平排序。</p><div id="compareContent"></div></dialog>
+  <dialog id="familyDialog" class="family-dialog" aria-labelledby="familyDialogTitle"><div class="dialog-top"><h2 id="familyDialogTitle">完整分支关系</h2><button class="icon-button close-dialog" aria-label="关闭分支关系"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><p class="family-dialog-note">此处集中查看完整隶属关系；各具体分支在首页金字塔中保留原有参考层次。</p><div id="familyDialogContent"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="printArea"></div>
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
