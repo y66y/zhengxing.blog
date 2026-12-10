@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:35:35.460406+00:00",
+  "updated_at": "2026-12-10T03:00:07.036290+00:00",
   "timezone": "Asia/Shanghai",
   "conferences": [
     {
@@ -8,8 +8,13 @@
       "step": 1,
       "url_template": "https://www.sigmobile.org/mobicom/{year}/cfp.html",
       "end_date": "2027-10-22",
-      "url": "https://www.sigmobile.org/mobicom/2027/cfp.html",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "Athens, Greece",
+        "venue": "",
+        "source": "https://www.sigmobile.org/mobicom/2027/",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Abstract Registration · Summer",
@@ -56,59 +61,22 @@
           "precision": "unknown"
         }
       ],
+      "url": "https://www.sigmobile.org/mobicom/2027/cfp.html",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Athens, Greece",
-        "venue": "",
-        "source": "https://www.sigmobile.org/mobicom/2027/",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "INFOCOM",
-      "year": 2027,
+      "year": 2028,
       "step": 1,
       "url_template": "https://infocom{year}.ieee-infocom.org/call-papers",
-      "end_date": "2027-05-27",
-      "url": "https://infocom2027.ieee-infocom.org/call-papers",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
-      "events": [
-        {
-          "label": "Abstract Due",
-          "instant": "2026-07-25T11:59:00+00:00",
-          "precision": "minute",
-          "original": "Abstract Due: Friday, 24 July 2026 (11:59 p.m. AOE)"
-        },
-        {
-          "label": "Full Paper Due",
-          "instant": "2026-08-01T11:59:00+00:00",
-          "precision": "minute",
-          "original": "Full Paper Due: Friday, 31 July 2026 (11:59 p.m. AOE)"
-        },
-        {
-          "label": "Early-Reject Notification",
-          "date": "2026-10-09",
-          "precision": "date",
-          "original": "Early-Reject Notification: Friday, 9 October 2026"
-        },
-        {
-          "label": "Acceptance Notification",
-          "date": "2026-12-08",
-          "precision": "date",
-          "original": "Acceptance Notification: Tuesday, 8 December 2026"
-        }
-      ],
-      "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Honolulu, Hawaii, USA",
-        "venue": "Hilton Hawaiian Village",
-        "source": "https://r6.ieee.org/hawaii/event/ieee-infocom-2027-ieee-conference-on-computer-communications/",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "end_date": "",
+      "events": [],
+      "url": "https://infocom2028.ieee-infocom.org/call-papers",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
+      "status": "source_unavailable",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "name": "AAAI",
@@ -116,9 +84,11 @@
       "step": 1,
       "url_template": "https://aaai.org/conference/aaai/aaai-{short}/areas-and-topics/",
       "end_date": "",
-      "url": "https://aaai.org/conference/aaai/aaai-28/areas-and-topics/",
       "events": [],
-      "status": "next_edition"
+      "url": "https://aaai.org/conference/aaai/aaai-28/areas-and-topics/",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
+      "status": "source_unavailable",
+      "error": "Requested edition not confirmed"
     },
     {
       "name": "WWW",
@@ -126,8 +96,13 @@
       "step": 1,
       "url_template": "https://www{year}.thewebconf.org/research-track-papers/",
       "end_date": "2027-05-14",
-      "url": "https://www2027.thewebconf.org/research-track-papers/",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "Dublin, Ireland",
+        "venue": "Dublin Royal Convention Centre",
+        "source": "https://www2027.thewebconf.org/",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Abstract Submission Deadline · Long Papers",
@@ -166,15 +141,10 @@
           "original": "04 January 2027"
         }
       ],
+      "url": "https://www2027.thewebconf.org/research-track-papers/",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Dublin, Ireland",
-        "venue": "Dublin Royal Convention Centre",
-        "source": "https://www2027.thewebconf.org/",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "ICCV",
@@ -182,18 +152,18 @@
       "step": 2,
       "url_template": "https://iccv.thecvf.com/Conferences/{year}/Dates",
       "end_date": "2027-10-07",
-      "url": "https://iccv.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
-      "events": [],
-      "status": "dates_unconfirmed",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
       "location": {
         "year": 2027,
         "city": "Hong Kong SAR, China",
         "venue": "Hong Kong Convention and Exhibition Centre",
         "source": "https://iccv.thecvf.com/Conferences/2027",
         "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      },
+      "events": [],
+      "url": "https://iccv.thecvf.com/Conferences/2027/Dates",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
+      "status": "dates_unconfirmed",
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "CVPR",
@@ -201,8 +171,13 @@
       "step": 1,
       "url_template": "https://cvpr.thecvf.com/Conferences/{year}/Dates",
       "end_date": "2027-06-24",
-      "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "Seattle, Washington, USA",
+        "venue": "",
+        "source": "https://cvpr.thecvf.com/Conferences/2027",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Paper Registration Deadline",
@@ -229,15 +204,10 @@
           "original": "Feb 25 '27 (Anywhere on Earth)"
         }
       ],
+      "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Seattle, Washington, USA",
-        "venue": "",
-        "source": "https://cvpr.thecvf.com/Conferences/2027",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "ACL",
@@ -245,8 +215,13 @@
       "step": 1,
       "url_template": "https://{year}.aclweb.org/",
       "end_date": "2027-08-22",
-      "url": "https://2027.aclweb.org/",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "Kyoto, Japan",
+        "venue": "",
+        "source": "https://2027.aclweb.org/",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "ARR submission deadline",
@@ -256,24 +231,21 @@
         },
         {
           "label": "Commitment deadline",
-          "original": "TBA",
-          "precision": "unknown"
+          "instant": "2027-03-16T11:59:59+00:00",
+          "precision": "end-of-day",
+          "original": "March 15, 2027"
         },
         {
           "label": "Notification of acceptance",
-          "original": "TBA",
-          "precision": "unknown"
+          "date": "2027-05-07",
+          "precision": "date",
+          "original": "May 7, 2027"
         }
       ],
+      "url": "https://2027.aclweb.org/",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Kyoto, Japan",
-        "venue": "",
-        "source": "https://2027.aclweb.org/",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "KDD",
@@ -281,30 +253,6 @@
       "step": 1,
       "url_template": "https://kdd{year}.kdd.org/research-track-call-for-papers/",
       "end_date": "2027-08-05",
-      "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
-      "events": [
-        {
-          "label": "Abstract Deadline · First Cycle",
-          "instant": "2026-07-20T11:59:59+00:00",
-          "precision": "end-of-day",
-          "original": "Abstract Deadline: July 19, 2026"
-        },
-        {
-          "label": "Paper Deadline · First Cycle",
-          "instant": "2026-07-27T11:59:59+00:00",
-          "precision": "end-of-day",
-          "original": "Paper Deadline: July 26, 2026"
-        },
-        {
-          "label": "Notification · First Cycle",
-          "date": "2026-11-14",
-          "precision": "date",
-          "original": "Notification: November 14, 2026"
-        }
-      ],
-      "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
       "expected_rounds": 2,
       "location": {
         "year": 2027,
@@ -312,7 +260,31 @@
         "venue": "San Jose McEnery Convention Center",
         "source": "https://kdd2027.kdd.org/",
         "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      },
+      "events": [
+        {
+          "label": "Abstract Deadline · First Cycle",
+          "instant": "2027-01-19T11:59:59+00:00",
+          "precision": "end-of-day",
+          "original": "Abstract Deadline: January 18, 2027"
+        },
+        {
+          "label": "Paper Deadline · First Cycle",
+          "instant": "2027-01-26T11:59:59+00:00",
+          "precision": "end-of-day",
+          "original": "Paper Deadline: January 25, 2027"
+        },
+        {
+          "label": "Notification · First Cycle",
+          "date": "2027-05-03",
+          "precision": "date",
+          "original": "Notification: May 3, 2027"
+        }
+      ],
+      "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
+      "status": "checked",
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "ICML",
@@ -320,8 +292,13 @@
       "step": 1,
       "url_template": "https://icml.cc/Conferences/{year}/Dates",
       "end_date": "2027-08-06",
-      "url": "https://icml.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "Rio de Janeiro, Brazil",
+        "venue": "Riocentro",
+        "source": "https://icml.cc/Conferences/2027",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Paper Submission Opens for Main Conference",
@@ -354,15 +331,10 @@
           "original": "May 03 '27"
         }
       ],
+      "url": "https://icml.cc/Conferences/2027/Dates",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Rio de Janeiro, Brazil",
-        "venue": "Riocentro",
-        "source": "https://icml.cc/Conferences/2027",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "NeurIPS",
@@ -370,16 +342,18 @@
       "step": 1,
       "url_template": "https://neurips.cc/Conferences/{year}/Dates",
       "end_date": "",
-      "url": "https://neurips.cc/Conferences/2027/Dates",
-      "events": [],
-      "status": "next_edition",
       "location": {
         "year": 2027,
         "city": "Europe",
         "venue": "City and venue to be announced",
         "source": "https://neurips.cc/Conferences/FutureMeetings",
         "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      },
+      "events": [],
+      "url": "https://neurips.cc/Conferences/2027/Dates",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
+      "status": "source_unavailable",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "name": "ICLR",
@@ -387,8 +361,13 @@
       "step": 1,
       "url_template": "https://iclr.cc/Conferences/{year}/Dates",
       "end_date": "2027-04-30",
-      "url": "https://iclr.cc/Conferences/2027/Dates",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "California, USA",
+        "venue": "City and venue awaiting confirmation",
+        "source": "https://iclr.cc/Conferences/2027",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Abstract Deadline",
@@ -415,15 +394,10 @@
           "original": "Dec 16 '26"
         }
       ],
+      "url": "https://iclr.cc/Conferences/2027/Dates",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "California, USA",
-        "venue": "City and venue awaiting confirmation",
-        "source": "https://iclr.cc/Conferences/2027",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "SIGIR",
@@ -431,8 +405,13 @@
       "step": 1,
       "url_template": "https://sigir{year}.org/pages/submit-full.html",
       "end_date": "2027-07-24",
-      "url": "https://sigir2027.org/pages/submit-full.html",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "San Jose, California, USA",
+        "venue": "Signia by Hilton San Jose",
+        "source": "https://sigir2027.org/",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Full paper abstract submission",
@@ -453,15 +432,10 @@
           "original": "April 5, 2027"
         }
       ],
+      "url": "https://sigir2027.org/pages/submit-full.html",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "San Jose, California, USA",
-        "venue": "Signia by Hilton San Jose",
-        "source": "https://sigir2027.org/",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "ACM Multimedia",
@@ -469,18 +443,18 @@
       "step": 1,
       "url_template": "https://{year}.acmmm.org/",
       "end_date": "2027-11-12",
-      "url": "https://2027.acmmm.org/",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
-      "events": [],
-      "status": "dates_unconfirmed",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
       "location": {
         "year": 2027,
         "city": "Hong Kong SAR, China",
         "venue": "AsiaWorld-Expo",
         "source": "https://2027.acmmm.org/",
         "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      },
+      "events": [],
+      "url": "https://2027.acmmm.org/",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
+      "status": "dates_unconfirmed",
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "NDSS",
@@ -488,8 +462,13 @@
       "step": 1,
       "url_template": "https://www.ndss-symposium.org/ndss{year}/submissions/call-for-papers/",
       "end_date": "",
-      "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "Seoul, Republic of Korea",
+        "venue": "Grand InterContinental Seoul Parnas Hotel",
+        "source": "https://www.ndss-symposium.org/ndss2027/",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Paper submission deadline · Summer Cycle",
@@ -534,15 +513,10 @@
           "original": "Mon, 25 January 2027: Major Revision notification"
         }
       ],
+      "url": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Seoul, Republic of Korea",
-        "venue": "Grand InterContinental Seoul Parnas Hotel",
-        "source": "https://www.ndss-symposium.org/ndss2027/",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "GLOBECOM",
@@ -550,8 +524,13 @@
       "step": 1,
       "url_template": "https://globecom{year}.ieee-globecom.org/",
       "end_date": "2026-12-11",
-      "url": "https://globecom2026.ieee-globecom.org/",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2026,
+        "city": "Macao SAR, China",
+        "venue": "",
+        "source": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Paper Submission Deadline",
@@ -560,15 +539,10 @@
           "original": "03 May 2026"
         }
       ],
+      "url": "https://globecom2026.ieee-globecom.org/",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2026,
-        "city": "Macao SAR, China",
-        "venue": "",
-        "source": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "ICC",
@@ -576,8 +550,13 @@
       "step": 1,
       "url_template": "https://icc{year}.ieee-icc.org/authors/call-symposium-papers",
       "end_date": "2027-06-03",
-      "url": "https://icc2027.ieee-icc.org/authors/call-symposium-papers",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "Washington, DC, USA",
+        "venue": "",
+        "source": "https://icc2027.ieee-icc.org/",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Paper Submission Deadline",
@@ -598,15 +577,10 @@
           "original": "19 February 2027"
         }
       ],
+      "url": "https://icc2027.ieee-icc.org/authors/call-symposium-papers",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Washington, DC, USA",
-        "venue": "",
-        "source": "https://icc2027.ieee-icc.org/",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     },
     {
       "name": "ICASSP",
@@ -614,8 +588,13 @@
       "step": 1,
       "url_template": "https://{year}.ieeeicassp.org/eventtype/important-dates/",
       "end_date": "2027-05-21",
-      "url": "https://2027.ieeeicassp.org/eventtype/important-dates/",
-      "checked_at": "2026-12-05T11:33:24.354027+00:00",
+      "location": {
+        "year": 2027,
+        "city": "Toronto, Canada",
+        "venue": "Metro Toronto Convention Centre",
+        "source": "https://2027.ieeeicassp.org/venue/",
+        "checked_at": "2026-12-05T11:49:12.795647+00:00"
+      },
       "events": [
         {
           "label": "Full Paper Submission Deadline",
@@ -636,15 +615,10 @@
           "original": "27 Jan 2027"
         }
       ],
+      "url": "https://2027.ieeeicassp.org/eventtype/important-dates/",
+      "checked_at": "2026-12-10T03:00:07.036290+00:00",
       "status": "checked",
-      "last_success": "2026-12-05T11:33:24.354027+00:00",
-      "location": {
-        "year": 2027,
-        "city": "Toronto, Canada",
-        "venue": "Metro Toronto Convention Centre",
-        "source": "https://2027.ieeeicassp.org/venue/",
-        "checked_at": "2026-12-05T11:49:12.795647+00:00"
-      }
+      "last_success": "2026-12-10T03:00:07.036290+00:00"
     }
   ]
 }
