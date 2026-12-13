@@ -184,17 +184,10 @@
   },
   {
     "name": "GLOBECOM",
-    "year": 2026,
+    "year": 2027,
     "step": 1,
     "url_template": "https://globecom{year}.ieee-globecom.org/",
-    "end_date": "2026-12-11",
-    "location": {
-      "year": 2026,
-      "city": "Macao SAR, China",
-      "venue": "",
-      "source": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
-      "checked_at": "2026-12-05T11:49:12.795647+00:00"
-    }
+    "end_date": ""
   },
   {
     "name": "ICC",
