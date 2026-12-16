@@ -128,17 +128,10 @@
   },
   {
     "name": "ICLR",
-    "year": 2027,
+    "year": 2028,
     "step": 1,
     "url_template": "https://iclr.cc/Conferences/{year}/Dates",
-    "end_date": "2027-04-30",
-    "location": {
-      "year": 2027,
-      "city": "California, USA",
-      "venue": "City and venue awaiting confirmation",
-      "source": "https://iclr.cc/Conferences/2027",
-      "checked_at": "2026-12-05T11:49:12.795647+00:00"
-    }
+    "end_date": ""
   },
   {
     "name": "SIGIR",
